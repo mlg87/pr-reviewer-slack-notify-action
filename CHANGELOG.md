@@ -1,3 +1,9 @@
+## [10.7.1](https://github.com/mlg87/pr-reviewer-slack-notify-action/compare/v10.7.0...v10.7.1) (2026-12-29)
+
+### CI
+
+* rebuild pr-reviewer.masoncod.es after each release ([#125](https://github.com/mlg87/pr-reviewer-slack-notify-action/issues/125)) ([2c6989b](https://github.com/mlg87/pr-reviewer-slack-notify-action/commit/2c6989b5d141af3940cd619a072b81c51108164d))
+
 ## [10.7.0](https://github.com/mlg87/pr-reviewer-slack-notify-action/compare/v10.6.0...v10.7.0) (2026-11-16)
 
 ### Documentation
