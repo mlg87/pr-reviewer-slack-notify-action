@@ -2,6 +2,8 @@
 
 This action posts a message to a Slack channel @ing the requested reviewers when a configured label is applied to a PR. Reviewers are automatically assigned from CODEOWNERS when the PR is opened, and the Slack notification is sent as soon as the trigger label is added — no polling or waiting for CI checks. This is easy to set up, but requires creating a Slack app with bot permissions.
 
+Website: [pr-reviewer.masoncod.es](https://pr-reviewer.masoncod.es)
+
 ## Setting up the Slack app
 
 [Create a Slack App](https://api.slack.com/apps) with `Bots` and `Permissions` functionality. It is worth noting that you will need administrator privileges for this, so hit up your IT team in advance. Once the app is created install it to your workspace and invite the bot to the channel you would messages posted to.
