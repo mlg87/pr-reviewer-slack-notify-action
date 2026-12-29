@@ -1,0 +1,24 @@
+# Rebuilds https://pr-reviewer.masoncod.es so it shows the latest release (mlg87/masoncodes-sites#24).
+# It follows the release workflow with `workflow_run` because a release published with GITHUB_TOKEN
+# starts no workflows of its own.
+name: Site
+
+on:
+  workflow_run:
+    workflows: [Release]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    permissions:
+      contents: read
+      id-token: write
+    uses: mlg87/masoncodes-sites/.github/workflows/deploy.yml@main
+    with:
+      site: pr-reviewer
